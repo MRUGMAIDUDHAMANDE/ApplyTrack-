@@ -1,0 +1,13 @@
+html {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-black);
+  color: var(--color-white-smoke);
+}
+
+#root {
+  min-height: 100vh;
+}
